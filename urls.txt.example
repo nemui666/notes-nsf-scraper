@@ -1,0 +1,3 @@
+# urls.txt — 1行に1URL（# から始まる行はコメント）
+http://notes.example.com/ecs/ecs033b.nsf/0/AABBCCDDEEFF00112233445566778899?OpenDocument
+http://notes.example.com/ecs/ecs033b.nsf/0/112233445566778899AABBCCDDEEFF00?OpenDocument
